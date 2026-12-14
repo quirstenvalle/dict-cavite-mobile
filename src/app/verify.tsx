@@ -37,7 +37,7 @@ export default function VerifyScreen({
   onVerified,
 }: VerifyScreenProps) {
   const email = getPendingEmail();
-  const inputRef = useRef<TextInput>(null);
+  const inputRef = useRef<any>(null);
   const [code, setCode] = useState("");
   const [error, setError] = useState<string | null>(null);
   const [notice, setNotice] = useState<string | null>(null);
